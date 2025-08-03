@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Divya Sengar | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <div class="logo-name">
+          <div class="logo-circle">DS</div>
+          <span class="brand">Divya Sengar</span>
+        </div>
+        <button class="burger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="actions">
+          <a href="Divya_Sengar-Biotechnoly-resume.pdf" class="btn" download>Resume</a>
+        </div>
+      </nav>
+
+      <div class="content">
+        <div class="text-block">
+          <span class="title">Biotechnology Undergraduate</span>
+          <h1>
+            Hello, I’m <span>Divya Sengar</span>
+          </h1>
+          <p>
+            Aspiring Biotechnology graduate with hands-on internship experience in DNA extraction,
+            serological testing, and molecular analysis at FSL Agra and DRDO Gwalior.
+            Passionate about research, sustainable development, and innovation in life sciences.
+          </p>
+          <div class="cta-group">
+            <a href="Divya_Sengar-Biotechnoly-resume.pdf" class="btn" download>Download CV</a>
+            <a href="https://www.linkedin.com/in/divya-sengar-461352307/" class="btn outline" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+        <div class="photo-block">
+          <img
+            src="IMG20241009142549-1.jpg"
+            alt="Divya Sengar"
+            class="profile-photo"
+          />
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+          I am pursuing B.Tech in Biotechnology from RBS College of Engineering, Agra with a CGPA of 7.96.
+          My academic background is supported by hands-on training at FSL Agra and DRDO Gwalior, where
+          I worked on genomic DNA extraction, PCR, and pathogen detection techniques.
+        </p>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Biogas from Kitchen Waste</h3>
+            <p>
+              Developed a technique to reduce kitchen waste and convert it into useful products such as
+              biodiesel, biogas, and biofertilizers.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Construction of MFC</h3>
+            <p>
+              Designed a microbial fuel cell (MFC) system to generate bioelectricity using wastewater,
+              combining sustainability and energy innovation.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <h2>Skills</h2>
+        <div class="skill-groups">
+          <div class="skill-box">
+            <h4>Technical</h4>
+            <p>Bioinformatics, Molecular Biology, Genetic Engineering</p>
+          </div>
+          <div class="skill-box">
+            <h4>Analytical Techniques</h4>
+            <p>PCR, Gel Electrophoresis, ELISA</p>
+          </div>
+          <div class="skill-box">
+            <h4>Professional</h4>
+            <p>Communication, Interpersonal, Problem-Solving</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <h2>Education</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>B.Tech in Biotechnology</h3>
+            <p>RBS College of Engineering, Agra — CGPA: 7.96 (May 2025)</p>
+          </div>
+          <div class="card">
+            <h3>Intermediate</h3>
+            <p>Shri Balvant Singh Public School, Hathras — 77% (May 2021)</p>
+          </div>
+          <div class="card">
+            <h3>High School</h3>
+            <p>Shri Balvant Singh Public School, Hathras — 82.4% (May 2019)</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h4>Email</h4>
+            <p><a href="mailto:divyasengar289@gmail.com">divyasengar289@gmail.com</a></p>
+          </div>
+          <div class="contact-card">
+            <h4>Phone</h4>
+            <p><a href="tel:+918791618840">+91 8791618840</a></p>
+          </div>
+          <div class="contact-card">
+            <h4>LinkedIn</h4>
+            <p>
+              <a
+                href="https://www.linkedin.com/in/divya-sengar-461352307/"
+                target="_blank"
+                rel="noopener"
+              >linkedin.com/in/divya-sengar-461352307</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>© <span id="year"></span> Divya Sengar. All rights reserved.</p>
+      </footer>
+    </main>
+
+    <script>
+      const burger = document.querySelector(".burger");
+      const navLinks = document.querySelector(".nav-links");
+      burger.addEventListener("click", () => {
+        navLinks.classList.toggle("open");
+        burger.classList.toggle("active");
+      });
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
